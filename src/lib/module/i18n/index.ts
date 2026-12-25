@@ -3,7 +3,6 @@ import en from "./lang/en";
 import ja from "./lang/ja";
 import zhtw from "./lang/zh-tw";
 import zhcn from "./lang/zh-cn";
-import es from "./lang/es";
 import { writable, type Writable } from "svelte/store";
 import { browser } from "$app/environment";
 import { page } from "$app/state";
@@ -18,7 +17,6 @@ export namespace I18N {
         ja,
         'zh-tw': zhtw,
         'zh-cn': zhcn,
-        es,
     }
 
     function getI18nProxy(target: I18N | any) {
